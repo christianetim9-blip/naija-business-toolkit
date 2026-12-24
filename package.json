@@ -1,0 +1,1 @@
+{"name":"naija-business-toolkit","version":"0.1.0","description":"Small utilities for Nigerian small businesses: phone validation, naira formatting, WhatsApp order parsing","type":"module","main":"src/index.js","exports":{".":"./src/index.js"},"scripts":{"test":"node --test"},"license":"MIT","keywords":["nigeria","whatsapp","automation","small-business"]}
