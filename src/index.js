@@ -1,0 +1,4 @@
+export function normalizeNigerianPhone(input){const d=String(input).replace(/\D/g,'');if(d.startsWith('234')&&d.length===13)return '+'+d;if(d.startsWith('0')&&d.length===11)return '+234'+d.slice(1);if(d.length===10)return '+234'+d;return null}
+export function isValidNigerianPhone(input){const n=normalizeNigerianPhone(input);return !!n&&/^\+234[789][01]\d{8}$/.test(n)}
+export function formatNaira(amount){return '₦'+Number(amount).toLocaleString('en-NG',{minimumFractionDigits:2,maximumFractionDigits:2})}
+export function parseWhatsAppOrder(text){const items=[];for(const line of String(text).split('\n')){const m=line.trim().match(/^(\d+)\s*[x×]\s*(.+?)(?:\s*@\s*₦?([\d,]+(?:\.\d+)?))?$/i);if(m)items.push({quantity:+m[1],name:m[2].trim(),unitPrice:m[3]?+m[3].replace(/,/g,''):null})}const total=items.reduce((s,i)=>s+(i.unitPrice?i.quantity*i.unitPrice:0),0);return{items,total,totalFormatted:formatNaira(total)}}
