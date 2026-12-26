@@ -1,6 +1,8 @@
 # Naija Business Toolkit
 
-Small, dependency-free JavaScript utilities for Nigerian small businesses building automations (Zapier, Make, n8n, WhatsApp bots, web stores).
+[![npm version](https://img.shields.io/npm/v/naija-business-toolkit.svg)](https://www.npmjs.com/package/naija-business-toolkit)
+
+Small, dependency-free JavaScript utilities for Nigerian small businesses building automations (Zapier, Make, n8n) and chatbots.
 
 ## Install
 ```bash
